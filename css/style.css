@@ -1,0 +1,113 @@
+/* ===========================
+   SARA DESIGN SYSTEM
+   =========================== */
+
+/* Google Font is already linked in index.html */
+
+/* ---------- CSS Variables ---------- */
+
+:root{
+
+    /* Colors */
+    --bg-primary:#FFFDFB;
+    --bg-secondary:#FFF8F7;
+    --bg-light:#FAF3EF;
+
+    --card:#FFFFFF;
+
+    --primary:#E8CFCF;
+    --primary-dark:#DDB6B6;
+
+    --text:#3E3E3E;
+    --text-light:#7C7C7C;
+
+    --border:#F2E7E5;
+
+    /* Shadows */
+    --shadow-soft:0 8px 30px rgba(0,0,0,.05);
+
+    /* Border Radius */
+    --radius:20px;
+
+    /* Transition */
+    --transition:.3s ease;
+
+}
+
+/* ---------- Reset ---------- */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* ---------- Body ---------- */
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:var(--bg-primary);
+
+    color:var(--text);
+
+    line-height:1.6;
+
+}
+
+/* ---------- Container ---------- */
+
+.container{
+
+    width:min(1200px,90%);
+
+    margin:auto;
+
+}
+
+/* ---------- Headings ---------- */
+
+h1,h2,h3{
+
+    font-family:'Playfair Display',serif;
+
+    font-weight:700;
+
+}
+
+/* ---------- Paragraph ---------- */
+
+p{
+
+    color:var(--text-light);
+
+}
+/* ===========================
+   GLOBAL ANIMATIONS
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+

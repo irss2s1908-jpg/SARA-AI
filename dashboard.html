@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+   <h1 id="welcomeText">
+👋 Welcome
+</h1>
+
+    <p id="userEmail">Loading...</p>
+    <p id="userDepartment"></p>
+
+<p id="userYear"></p>
+
+    <div class="cards">
+
+        <a href="resources.html" style="text-decoration:none;color:inherit;">
+
+<div class="card">
+
+📚
+
+<h3>Resources</h3>
+
+</div>
+
+</a>
+
+        <div class="card">
+            📊
+            <h3>Attendance</h3>
+        </div>
+
+        <div class="card">
+            🎓
+            <h3>CGPA</h3>
+        </div>
+
+        <div class="card">
+            👥
+            <h3>Communities</h3>
+        </div>
+
+        <div class="card">
+            🤖
+            <h3>Sara AI</h3>
+        </div>
+
+    </div>
+
+    <br>
+
+    <button id="logoutBtn">
+        Logout
+    </button>
+
+</div>
+<div class="ai-button" onclick="openAI()">
+    🤖
+</div>
+
+<script type="module" src="js/dashboard.js"></script>
+<footer class="footer">
+    Made with ❤️ by Team Sara AI | Saranathan College of Engineering
+</footer>
+<script>
+function openAI(){
+
+    alert("🤖 Sara AI is coming in the next update!");
+
+}
+</script>
+
+</body>
+</html>

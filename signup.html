@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Sara AI</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+</head>
+
+<body>
+
+<section class="auth-page">
+
+<div class="auth-card">
+
+<div class="logo">
+
+🤖 <span>Sara AI</span>
+
+</div>
+
+<h1>Create Account</h1>
+
+<p class="subtitle">
+
+Join the AI-powered Freshers Portal and start your journey.
+
+</p>
+
+<form id="signupForm">
+
+<!-- Full Name -->
+
+<div class="input-group">
+
+<label>Full Name</label>
+
+<div class="input-box">
+
+<i class="bi bi-person"></i>
+
+<input
+type="text"
+id="fullName"
+placeholder="Enter your full name"
+required>
+
+</div>
+
+</div>
+
+<!-- Email -->
+
+<div class="input-group">
+
+<label>Email</label>
+
+<div class="input-box">
+
+<i class="bi bi-envelope"></i>
+
+<input
+type="email"
+id="email"
+placeholder="Enter your email"
+required>
+
+</div>
+
+</div>
+
+<!-- Password -->
+
+<div class="input-group">
+
+<label>Password</label>
+
+<div class="input-box">
+
+<i class="bi bi-lock"></i>
+
+<input
+type="password"
+id="password"
+placeholder="Create a password"
+required>
+
+</div>
+
+</div>
+
+<!-- Confirm Password -->
+
+<div class="input-group">
+
+<label>Confirm Password</label>
+
+<div class="input-box">
+
+<i class="bi bi-shield-lock"></i>
+
+<input
+type="password"
+id="confirmPassword"
+placeholder="Confirm password"
+required>
+
+</div>
+
+</div>
+<!-- Department -->
+
+<div class="input-group">
+
+<label>Department</label>
+
+<div class="input-box">
+
+<i class="bi bi-building"></i>
+
+<select id="department" required>
+
+<option value="">Select Department</option>
+
+<option>ECE</option>
+
+<option>CSE</option>
+
+<option>IT</option>
+
+<option>EEE</option>
+
+<option>Mechanical</option>
+
+<option>Civil</option>
+
+<option>ICE</option>
+
+<option>MBA</option>
+
+<option>MCA</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- Year -->
+
+<div class="input-group">
+
+<label>Year</label>
+
+<div class="input-box">
+
+<i class="bi bi-mortarboard"></i>
+
+<select id="year" required>
+
+<option value="">Select Year</option>
+
+<option>1st Year</option>
+
+<option>2nd Year</option>
+
+<option>3rd Year</option>
+
+<option>4th Year</option>
+
+</select>
+
+</div>
+
+</div>
+
+<button
+type="submit"
+class="primary-btn">
+
+Create Account
+
+</button>
+
+</form>
+
+<button
+id="googleSignup"
+class="google-btn">
+
+<i class="bi bi-google"></i>
+
+Continue with Google
+
+</button>
+
+<p class="bottom-text">
+
+Already have an account?
+
+<a href="login.html">
+
+Login
+
+</a>
+
+</p>
+</div>
+
+</section>
+
+<!-- Firebase -->
+<script type="module" src="js/firebase.js"></script>
+
+<!-- Authentication -->
+<script type="module" src="js/auth.js"></script>
+<script>
+document.querySelectorAll("input, select").forEach(field=>{
+    field.addEventListener("focus",()=>{
+        field.parentElement.style.transform="scale(1.02)";
+    });
+
+    field.addEventListener("blur",()=>{
+        field.parentElement.style.transform="scale(1)";
+    });
+});
+</script>
+
+</body>
+
+</html>
